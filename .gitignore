@@ -1,0 +1,8 @@
+.env
+node_modules/
+npm-debug.log*
+.DS_Store
+.vscode/
+Thumbs.db
+mcp.json
+figma_node.json
